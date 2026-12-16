@@ -10,6 +10,7 @@ css/styles.css      Design system, layout, dark/light themes, responsive rules
 js/main.js          Theme toggle, mobile menu, scroll reveal, active navigation
 assets/favicon.svg  Site icon
 firebase.json       Firebase Hosting configuration
+.firebaserc         Default Firebase project setting
 ```
 
 ## Run locally
@@ -39,27 +40,20 @@ http://localhost:8080
 
 ## Deploy to Firebase Hosting
 
+Live site: https://tarunms547.web.app
+
 From this folder:
 
 ```bash
 npm install -g firebase-tools
 firebase login
-firebase init hosting
+firebase use tarunms547
+firebase deploy --only hosting
 ```
 
-When prompted:
+The `.firebaserc` file already sets `tarunms547` as the default project, and `firebase.json` configures `.` as the public directory with single-page rewrites.
 
-- Use the existing `firebase.json`
-- Set public directory to `.`
-- Configure as a single-page app: `Yes`
-
-Then deploy:
-
-```bash
-firebase deploy
-```
-
-Firebase will provide the hosting URL. A custom domain can be connected later from the Firebase Hosting console.
+A custom domain can be connected later from the Firebase Hosting console.
 
 ## Notes
 
