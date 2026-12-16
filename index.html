@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Tarun M S — Frontend Developer, AI & Data Science Student, and Aspiring AI Engineer.">
+  <meta name="theme-color" content="#0A0A0A">
+  <title>Tarun M S — Frontend Developer & AI Enthusiast</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="css/styles.css">
+  <script>
+    (function () {
+      document.documentElement.classList.add('js');
+      try {
+        var savedTheme = localStorage.getItem('portfolio-theme');
+        var systemTheme = window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark';
+        document.documentElement.setAttribute('data-theme', savedTheme || systemTheme);
+      } catch (error) {
+        document.documentElement.setAttribute('data-theme', 'dark');
+      }
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <svg class="svg-sprite" aria-hidden="true" focusable="false">
+    <symbol id="icon-arrow" viewBox="0 0 24 24">
+      <path d="M5 12h14M13 6l6 6-6 6"/>
+    </symbol>
+    <symbol id="icon-mail" viewBox="0 0 24 24">
+      <rect x="3" y="5" width="18" height="14" rx="2"/>
+      <path d="m3 7 9 6 9-6"/>
+    </symbol>
+    <symbol id="icon-github" viewBox="0 0 24 24">
+      <path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.9a3.4 3.4 0 0 0-.9-2.6c3-.3 6.2-1.5 6.2-6.7A5.2 5.2 0 0 0 19.2 4a4.8 4.8 0 0 0-.1-3.5S17.8.2 15 2a12.4 12.4 0 0 0-6 0C6.2.2 4.9.5 4.9.5A4.8 4.8 0 0 0 4.8 4a5.2 5.2 0 0 0-1.4 3.8c0 5.2 3.2 6.4 6.2 6.7A3.4 3.4 0 0 0 9 17.1V21"/>
+    </symbol>
+    <symbol id="icon-linkedin" viewBox="0 0 24 24">
+      <path d="M6.5 8.5V19M6.5 5.5v.01M11 19v-6.2c0-1.7 1.3-3 3-3s3 1.3 3 3V19M11 11v8"/>
+    </symbol>
+    <symbol id="icon-globe" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="9"/>
+      <path d="M3.5 9h17M3.5 15h17M12 3c2.5 2.5 3.7 5.5 3.7 9S14.5 18.5 12 21c-2.5-2.5-3.7-5.5-3.7-9S9.5 5.5 12 3Z"/>
+    </symbol>
+    <symbol id="icon-sun" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="4"/>
+      <path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>
+    </symbol>
+    <symbol id="icon-moon" viewBox="0 0 24 24">
+      <path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5a8.5 8.5 0 1 0 10.7 10.7Z"/>
+    </symbol>
+    <symbol id="icon-code" viewBox="0 0 24 24">
+      <path d="m8 8-4 4 4 4M16 8l4 4-4 4M14 5l-4 14"/>
+    </symbol>
+    <symbol id="icon-spark" viewBox="0 0 24 24">
+      <path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8L12 3Z"/>
+      <path d="M19 16l.7 2.3L22 19l-2.3.7L19 22l-.7-2.3L16 19l2.3-.7L19 16Z"/>
+    </symbol>
+    <symbol id="icon-target" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="9"/>
+      <circle cx="12" cy="12" r="5"/>
+      <circle cx="12" cy="12" r="1"/>
+    </symbol>
+  </svg>
+
+  <header class="site-header" id="top">
+    <nav class="nav container" aria-label="Primary navigation">
+      <a class="brand" href="#home" aria-label="Tarun M S — home">
+        <span class="brand-mark">TM</span>
+        <span class="brand-name">Tarun <span>M S</span></span>
+      </a>
+
+      <ul class="nav-menu" id="primary-menu">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <button class="theme-toggle" type="button" aria-label="Switch to light mode" title="Switch to light mode">
+        <svg class="icon icon-sun"><use href="#icon-sun"></use></svg>
+        <svg class="icon icon-moon"><use href="#icon-moon"></use></svg>
+      </button>
+
+      <button class="nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-menu">
+        <span class="hamburger" aria-hidden="true">
+          <span></span>
+          <span></span>
+          <span></span>
+        </span>
+      </button>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="section hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> Open to internships &amp; collaborations</p>
+          <h1>Hi, I’m <span class="accent-text">Tarun M S</span>.</h1>
+          <p class="hero-subtitle">I build <span class="gradient-text">interactive digital experiences</span> at the intersection of frontend development and artificial intelligence.</p>
+          <p class="hero-description">Frontend Developer, AI &amp; Data Science student, and aspiring AI engineer focused on turning creative ideas into functional, user-friendly products.</p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects">
+              View Projects
+              <svg class="icon"><use href="#icon-arrow"></use></svg>
+            </a>
+            <a class="btn btn-outline" href="#contact">Contact Me</a>
+          </div>
+
+          <ul class="social-list" aria-label="Social links">
+            <li>
+              <a href="https://github.com/TarunMS547" target="_blank" rel="noopener noreferrer">
+                <svg class="icon"><use href="#icon-github"></use></svg> GitHub
+              </a>
+            </li>
+            <li>
+              <a href="https://www.linkedin.com/in/tarun-m-s-7351b4242/" target="_blank" rel="noopener noreferrer">
+                <svg class="icon"><use href="#icon-linkedin"></use></svg> LinkedIn
+              </a>
+            </li>
+            <li>
+              <a href="mailto:tarunms098@gmail.com">
+                <svg class="icon"><use href="#icon-mail"></use></svg> Email
+              </a>
+            </li>
+          </ul>
+
+          <div class="hero-stats" aria-label="Portfolio highlights">
+            <div class="stat">
+              <strong>13+</strong>
+              <span>Projects built</span>
+            </div>
+            <div class="stat">
+              <strong>06</strong>
+              <span>Live web apps</span>
+            </div>
+            <div class="stat">
+              <strong>02</strong>
+              <span>Core fields</strong>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal" aria-hidden="true">
+          <span class="orb orb-one"></span>
+          <span class="orb orb-two"></span>
+
+          <div class="profile-card">
+            <div class="profile-card-top">
+              <span class="window-dots"><span></span><span></span><span></span></span>
+              <span>tarun@portfolio:~</span>
+              <svg class="icon"><use href="#icon-code"></use></svg>
+            </div>
+
+            <div class="monogram-wrap">
+              <span class="monogram-ring ring-one"></span>
+              <span class="monogram-ring ring-two"></span>
+              <span class="monogram-cross"></span>
+              <span class="monogram">TM</span>
+            </div>
+
+            <div class="profile-code">
+              <span class="token-key">const</span> tarun = {
+              <br>&nbsp;&nbsp;focus: <span class="token-string">"frontend + AI"</span>,
+              <br>&nbsp;&nbsp;location: <span class="token-string">"Tamil Nadu, IN"</span>,
+              <br>&nbsp;&nbsp;status: <span class="token-string">"building"</span>
+              <br>};
+            </div>
+
+            <div class="profile-card-footer">
+              <span class="status-pill"><span></span> Available for work</span>
+              <span class="tech-mini">HTML · CSS · JS · Python</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <a class="scroll-cue" href="#about" aria-label="Scroll to about section"><span></span></a>
+    </section>
+
+    <section class="section about" id="about">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="section-kicker">01 / About</p>
+          <h2>Building useful technology, one interface at a time.</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-copy reveal">
+            <p class="lead">I’m a B.Tech Artificial Intelligence and Data Science student at Erode Sengunthar Engineering College, focused on frontend development and AI-powered applications.</p>
+            <p>I enjoy transforming creative ideas into functional, interactive, and user-friendly digital experiences. I have built and deployed multiple web applications, explored AI-based problem solving, and continued improving through hands-on experimentation.</p>
+            <p>My goal is to grow into a skilled software developer who contributes to innovative teams and builds technology with real-world impact.</p>
+
+            <div class="about-points">
+              <article class="about-point">
+                <span class="point-icon"><svg class="icon"><use href="#icon-code"></use></svg></span>
+                <div>
+                  <h3>Frontend craft</h3>
+                  <p>Responsive, accessible interfaces built with clean HTML, CSS, and JavaScript.</p>
+                </div>
+              </article>
+              <article class="about-point">
+                <span class="point-icon"><svg class="icon"><use href="#icon-spark"></use></svg></span>
+                <div>
+                  <h3>AI curiosity</h3>
+                  <p>Foundations in artificial intelligence and machine learning applied through projects.</p>
+                </div>
+              </article>
+              <article class="about-point">
+                <span class="point-icon"><svg class="icon"><use href="#icon-target"></use></svg></span>
+                <div>
+                  <h3>Problem solving</h3>
+                  <p>Practical thinking, continuous learning, and a bias toward building useful products.</p>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <div class="about-panel reveal">
+            <div class="panel-header">
+              <span class="window-dots"><span></span><span></span><span></span></span>
+              <span>profile.json</span>
+            </div>
+            <dl class="info-list">
+              <div><dt>Name</dt><dd>Tarun M S</dd></div>
+              <div><dt>Role</dt><dd>Frontend Developer</dd></div>
+              <div><dt>Field</dt><dd>AI &amp; Data Science</dd></div>
+              <div><dt>Location</dt><dd>Tamil Nadu, India</dd></div>
+              <div><dt>Learning</dt><dd>AI Engineering</dd></div>
+              <div><dt>Status</dt><dd><span class="inline-status">Open to opportunities</span></dd></div>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section skills" id="skills">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="section-kicker">02 / Skills</p>
+          <h2>The toolkit behind the work.</h2>
+          <p class="section-intro">A practical mix of frontend engineering, programming fundamentals, and AI foundations.</p>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-card reveal">
+            <span class="category-index">01</span>
+            <h3>Languages</h3>
+            <div class="badge-list">
+              <span class="skill-badge">HTML5</span>
+              <span class="skill-badge">CSS3</span>
+              <span class="skill-badge">JavaScript</span>
+              <span class="skill-badge">Python</span>
+              <span class="skill-badge">C Programming</span>
+            </div>
+          </article>
+
+          <article class="skill-card reveal">
+            <span class="category-index">02</span>
+            <h3>Frontend</h3>
+            <div class="badge-list">
+              <span class="skill-badge">Responsive Design</span>
+              <span class="skill-badge">UI Development</span>
+              <span class="skill-badge">Web Deployment</span>
+              <span class="skill-badge">Interaction Design</span>
+              <span class="skill-badge">Performance Basics</span>
+            </div>
+          </article>
+
+          <article class="skill-card reveal">
+            <span class="category-index">03</span>
+            <h3>Tools &amp; Platforms</h3>
+            <div class="badge-list">
+              <span class="skill-badge">VS Code</span>
+              <span class="skill-badge">Git</span>
+              <span class="skill-badge">GitHub</span>
+              <span class="skill-badge">Firebase</span>
+              <span class="skill-badge">Firebase Hosting</span>
+              <span class="skill-badge">Chrome DevTools</span>
+            </div>
+          </article>
+
+          <article class="skill-card reveal">
+            <span class="category-index">04</span>
+            <h3>Core Concepts</h3>
+            <div class="badge-list">
+              <span class="skill-badge">Problem Solving</span>
+              <span class="skill-badge">AI Fundamentals</span>
+              <span class="skill-badge">ML Fundamentals</span>
+              <span class="skill-badge">AI-assisted Development</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section projects" id="projects">
+      <div class="container">
+        <div class="section-heading section-heading-split reveal">
+          <div>
+            <p class="section-kicker">03 / Projects</p>
+            <h2>Selected work.</h2>
+          </div>
+          <p class="section-intro">A collection of deployed applications, AI-focused concepts, and interactive web experiences.</p>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card reveal">
+            <div class="project-preview">
+              <span class="preview-glyph">WX</span>
+              <span class="preview-label">Sustainability Platform</span>
+            </div>
+            <div class="project-body">
+              <p class="project-category">Web Application</p>
+              <h3>WASTEX</h3>
+              <p>A textile waste management platform that brings structure and visibility to waste collection, tracking, and sustainable disposal workflows.</p>
+              <div class="project-tags">
+                <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span><span class="tag">Firebase</span>
+              </div>
+              <div class="project-actions">
+                <a class="project-link project-link-primary" href="https://wastex-ad72c.web.app/" target="_blank" rel="noopener noreferrer">Live Demo <svg class="icon"><use href="#icon-arrow"></use></svg></a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-preview">
+              <span class="preview-glyph">CO₂</span>
+              <span class="preview-label">AI for Sustainability</span>
+            </div>
+            <div class="project-body">
+              <p class="project-category">AI &amp; Data</p>
+              <h3>Carbon Intelligence</h3>
+              <p>An industrial carbon optimization concept focused on analyzing emissions data and supporting smarter sustainability decisions.</p>
+              <div class="project-tags">
+                <span class="tag">Python</span><span class="tag">AI</span><span class="tag">Data</span>
+              </div>
+              <div class="project-actions">
+                <a class="project-link project-link-primary" href="https://github.com/TarunMS547/carbon-intelligence" target="_blank" rel="noopener noreferrer">View Code <svg class="icon"><use href="#icon-arrow"></use></svg></a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-preview">
+              <span class="preview-glyph">DM</span>
+              <span class="preview-label">Emergency Response</span>
+            </div>
+            <div class="project-body">
+              <p class="project-category">Problem Solving</p>
+              <h3>Disaster Management System</h3>
+              <p>A disaster management system designed to organize critical information and support clearer coordination during emergency response scenarios.</p>
+              <div class="project-tags">
+                <span class="tag">Frontend</span><span class="tag">Systems</span><span class="tag">GitHub</span>
+              </div>
+              <div class="project-actions">
+                <a class="project-link project-link-primary" href="https://github.com/TarunMS547/disaster-management" target="_blank" rel="noopener noreferrer">View Code <svg class="icon"><use href="#icon-arrow"></use></svg></a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-preview">
+              <span class="preview-glyph">↔</span>
+              <span class="preview-label">Utility Tool</span>
+            </div>
+            <div class="project-body">
+              <p class="project-category">Web Utility</p>
+              <h3>OmniConvert</h3>
+              <p>A universal file converter that simplifies everyday file transformations through a clean, browser-based interface.</p>
+              <div class="project-tags">
+                <span class="tag">JavaScript</span><span class="tag">UI</span><span class="tag">Firebase</span>
+              </div>
+              <div class="project-actions">
+                <a class="project-link project-link-primary" href="https://omniconvert-70862.web.app/" target="_blank" rel="noopener noreferrer">Live Demo <svg class="icon"><use href="#icon-arrow"></use></svg></a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-preview">
+              <span class="preview-glyph">NIFT</span>
+              <span class="preview-label">Institutional Website</span>
+            </div>
+            <div class="project-body">
+              <p class="project-category">Institutional Web</p>
+              <h3>AIC NIFT-TEA</h3>
+              <p>An institutional website presenting the organization’s programs, initiatives, and information in a professional digital format.</p>
+              <div class="project-tags">
+                <span class="tag">Web Design</span><span class="tag">HTML</span><span class="tag">CSS</span>
+              </div>
+              <div class="project-actions">
+                <a class="project-link project-link-primary" href="https://www.aicnifttea.org/" target="_blank" rel="noopener noreferrer">Visit Site <svg class="icon"><use href="#icon-arrow"></use></svg></a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-preview">
+              <span class="preview-glyph">ATA</span>
+              <span class="preview-label">Secure Access</span>
+            </div>
+            <div class="project-body">
+              <p class="project-category">Web Application</p>
+              <h3>ATA</h3>
+              <p>A web application built around secure access and streamlined user flows, with a focused login experience.</p>
+              <div class="project-tags">
+                <span class="tag">Frontend</span><span class="tag">Auth UI</span><span class="tag">Firebase</span>
+              </div>
+              <div class="project-actions">
+                <a class="project-link project-link-primary" href="https://ata-4b90a.web.app/login" target="_blank" rel="noopener noreferrer">Live Demo <svg class="icon"><use href="#icon-arrow"></use></svg></a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <details class="archive reveal">
+          <summary>
+            View all projects
+            <svg class="icon chevron"><use href="#icon-arrow"></use></svg>
+          </summary>
+          <div class="archive-grid">
+            <article class="mini-card">
+              <div>
+                <span class="mini-index">07</span>
+                <h3>BabyNexa</h3>
+                <p>Baby name generator with an interactive discovery experience.</p>
+              </div>
+              <a href="https://babynexa-4fb9b.web.app/" target="_blank" rel="noopener noreferrer" aria-label="Open BabyNexa live demo">↗</a>
+            </article>
+            <article class="mini-card">
+              <div>
+                <span class="mini-index">08</span>
+                <h3>Love Calculator</h3>
+                <p>Playful compatibility checker with instant results.</p>
+              </div>
+              <a href="https://lovecalculator-c93e9.web.app/" target="_blank" rel="noopener noreferrer" aria-label="Open Love Calculator live demo">↗</a>
+            </article>
+            <article class="mini-card">
+              <div>
+                <span class="mini-index">09</span>
+                <h3>Motion Vault Fest</h3>
+                <p>Interactive web experience for a creative festival concept.</p>
+              </div>
+              <a href="https://github.com/TarunMS547/motionvaultfest" target="_blank" rel="noopener noreferrer" aria-label="View Motion Vault Fest code">↗</a>
+            </article>
+            <article class="mini-card">
+              <div>
+                <span class="mini-index">10</span>
+                <h3>File Converter</h3>
+                <p>A focused file conversion utility built as a standalone experiment.</p>
+              </div>
+              <span class="mini-note">Project</span>
+            </article>
+            <article class="mini-card">
+              <div>
+                <span class="mini-index">11</span>
+                <h3>Image Converter</h3>
+                <p>Image format conversion tool with a simple user flow.</p>
+              </div>
+              <span class="mini-note">Project</span>
+            </article>
+            <article class="mini-card">
+              <div>
+                <span class="mini-index">12</span>
+                <h3>Tester</h3>
+                <p>Testing application created for quick interactive checks.</p>
+              </div>
+              <span class="mini-note">Project</span>
+            </article>
+            <article class="mini-card">
+              <div>
+                <span class="mini-index">13</span>
+                <h3>BK Calculator</h3>
+                <p>Calculator application for fast everyday computations.</p>
+              </div>
+              <span class="mini-note">Project</span>
+            </article>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <section class="section experience" id="experience">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="section-kicker">04 / Journey</p>
+          <h2>Experience &amp; education.</h2>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item reveal">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <div class="timeline-card">
+              <p class="timeline-date">Present</p>
+              <h3>Student Developer</h3>
+              <p class="timeline-place">Personal &amp; Academic Projects</p>
+              <ul>
+                <li>Developed and deployed multiple frontend web applications.</li>
+                <li>Built interactive websites and responsive user interfaces.</li>
+                <li>Worked with HTML, CSS, JavaScript, and Firebase Hosting.</li>
+                <li>Explored AI-powered application concepts and practical problem solving.</li>
+                <li>Maintained personal development projects using GitHub.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <div class="timeline-card">
+              <p class="timeline-date">2024 — Present</p>
+              <h3>B.Tech, Artificial Intelligence and Data Science</h3>
+              <p class="timeline-place">Erode Sengunthar Engineering College · Erode, Tamil Nadu</p>
+              <p>Currently in the second year of an undergraduate program focused on artificial intelligence, data science, and software development fundamentals.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div class="container">
+        <div class="contact-card reveal">
+          <div class="contact-copy">
+            <p class="section-kicker">05 / Contact</p>
+            <h2>Have a project or opportunity in mind?</h2>
+            <p>I’m always interested in collaborating on meaningful web experiences, frontend projects, and AI-powered ideas.</p>
+          </div>
+          <div class="contact-actions">
+            <a class="btn btn-primary" href="mailto:tarunms098@gmail.com">
+              Send Email
+              <svg class="icon"><use href="#icon-arrow"></use></svg>
+            </a>
+            <div class="contact-links">
+              <a href="https://github.com/TarunMS547" target="_blank" rel="noopener noreferrer"><svg class="icon"><use href="#icon-github"></use></svg> GitHub</a>
+              <a href="https://www.linkedin.com/in/tarun-m-s-7351b4242/" target="_blank" rel="noopener noreferrer"><svg class="icon"><use href="#icon-linkedin"></use></svg> LinkedIn</a>
+              <a href="mailto:tarunms098@gmail.com"><svg class="icon"><use href="#icon-mail"></use></svg> tarunms098@gmail.com</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year">2026</span> Tarun M S. All rights reserved.</p>
+      <p>Built with HTML, CSS &amp; JavaScript.</p>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
